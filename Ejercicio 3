@@ -1,0 +1,26 @@
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        int numero = 0;
+        bool esNumeroValido = false;
+
+        while (!esNumeroValido)
+        {
+            Console.Write("Ingresa un número entero: ");
+            try
+            {
+                numero = int.Parse(Console.ReadLine());
+                esNumeroValido = true;
+            }
+            catch (FormatException)
+            {
+                Console.WriteLine("Error: Entrada no es un número válido. Intenta de nuevo.");
+            }
+        }
+
+        Console.WriteLine($"Número ingresado correctamente: {numero}");
+    }
+}
