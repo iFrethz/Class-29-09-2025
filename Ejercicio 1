@@ -1,0 +1,27 @@
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        try
+        {
+            Console.Write("Ingresa el primer número entero: ");
+            int num1 = int.Parse(Console.ReadLine());
+
+            Console.Write("Ingresa el segundo número entero: ");
+            int num2 = int.Parse(Console.ReadLine());
+
+            int resultado = num1 / num2;
+            Console.WriteLine($"Resultado de la división: {resultado}");
+        }
+        catch (DivideByZeroException)
+        {
+            Console.WriteLine("Error: No se puede dividir entre cero.");
+        }
+        catch (FormatException)
+        {
+            Console.WriteLine("Error: Debes ingresar números enteros válidos.");
+        }
+    }
+}
