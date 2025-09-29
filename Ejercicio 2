@@ -1,0 +1,25 @@
+using System;
+using System.Collections.Generic;
+
+class Program
+{
+    static void Main()
+    {
+        List<string> nombres = new List<string> { "Ana", "Juan", "Luisa" };
+
+        Console.Write("Ingresa un índice para mostrar un nombre (0-2): ");
+        try
+        {
+            int indice = int.Parse(Console.ReadLine());
+            Console.WriteLine($"Nombre en el índice {indice}: {nombres[indice]}");
+        }
+        catch (ArgumentOutOfRangeException)
+        {
+            Console.WriteLine("Error: El índice está fuera de rango.");
+        }
+        catch (FormatException)
+        {
+            Console.WriteLine("Error: Debes ingresar un número entero válido.");
+        }
+    }
+}
